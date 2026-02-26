@@ -1,0 +1,15 @@
+{
+    "name": "library/management-system",
+    "description": "Multiplatformski sistem za upravljanje bibliotekom",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.8",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}

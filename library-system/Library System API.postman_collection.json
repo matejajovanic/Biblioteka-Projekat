@@ -1,0 +1,359 @@
+{
+  "info": {
+    "_postman_id": "d4871da3-57c3-407a-ade9-51467c967e8a",
+    "name": "Library System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52632222",
+    "_collection_link": "https://go.postman.co/collection/52632222-d4871da3-57c3-407a-ade9-51467c967e8a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Books",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Get All Books",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/library-system/api/books.php",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "library-system",
+                "api",
+                "books.php"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Mon, 23 Feb 2026 16:47:30 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.0.30"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": 200,\n    \"message\": \"All books\",\n    \"data\": [\n        {\n            \"id\": \"1\",\n            \"title\": \"Novi naslov\",\n            \"author\": \"Novi autor\",\n            \"isbn\": \"9788610006513\",\n            \"description\": \"Jedan od najpoznatijih romana svetske književnosti. Priča o ljubavi, strasti i tragediji u ruskom visokom društvu 19. veka.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Vulkan izdavaštvo\",\n            \"publish_year\": \"1877\",\n            \"page_count\": \"864\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=1LNzDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"5\",\n            \"available_copies\": \"5\",\n            \"google_books_id\": null,\n            \"location_id\": \"1\",\n            \"qr_code\": \"BOOK-00001\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-23 17:21:14\"\n        },\n        {\n            \"id\": \"2\",\n            \"title\": \"Zločin i kazna\",\n            \"author\": \"Fjodor Dostojevski\",\n            \"isbn\": \"9788610006520\",\n            \"description\": \"Psihološki roman o mladom studentu Raskolnikovu koji počini ubistvo i suočava se sa moralnim posledicama svog čina.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Vulkan izdavaštvo\",\n            \"publish_year\": \"1866\",\n            \"page_count\": \"672\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=kLReDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"1\",\n            \"qr_code\": \"BOOK-00002\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"4\",\n            \"title\": \"Starac i more\",\n            \"author\": \"Ernest Hemingvej\",\n            \"isbn\": \"9788610002546\",\n            \"description\": \"Priča o starom ribaru Santijagu i njegovoj borbi sa ogromnom ribom na otvorenom moru. Nobelova nagrada za književnost.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1952\",\n            \"page_count\": \"128\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=bDDIAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"2\",\n            \"google_books_id\": null,\n            \"location_id\": \"1\",\n            \"qr_code\": \"BOOK-00004\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"5\",\n            \"title\": \"1984\",\n            \"author\": \"Džordž Orvel\",\n            \"isbn\": \"9788610004215\",\n            \"description\": \"Distopijski roman o totalitarnom društvu u kojem Veliki Brat nadgleda svaki aspekt života građana.\",\n            \"category_id\": \"2\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1949\",\n            \"page_count\": \"352\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=kotPYEqx7kMC&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"5\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"3\",\n            \"qr_code\": \"BOOK-00005\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-21 17:21:58\"\n        },\n        {\n            \"id\": \"6\",\n            \"title\": \"Majstor i Margarita\",\n            \"author\": \"Mihail Bulgakov\",\n            \"isbn\": \"9788610005328\",\n            \"description\": \"Fantastični roman koji se odvija u Moskvi 1930-ih, sa pojavom đavola koji donosi haos u živote stanovnika.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1967\",\n            \"page_count\": \"480\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=7pXxAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"1\",\n            \"qr_code\": \"BOOK-00006\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-21 17:26:04\"\n        },\n        {\n            \"id\": \"7\",\n            \"title\": \"Sapijens: Kratka istorija čovečanstva\",\n            \"author\": \"Juval Noa Harari\",\n            \"isbn\": \"9788610013856\",\n            \"description\": \"Fascinantno putovanje kroz istoriju ljudske vrste od kamenog doba do danas.\",\n            \"category_id\": \"3\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"2011\",\n            \"page_count\": \"480\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=FmyBAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"4\",\n            \"qr_code\": \"BOOK-00007\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"8\",\n            \"title\": \"Kratka istorija vremena\",\n            \"author\": \"Stiven Hoking\",\n            \"isbn\": \"9788610009231\",\n            \"description\": \"Popularnoznaučna knjiga o kosmologiji, crnim rupama, velikom prasku i prirodi vremena.\",\n            \"category_id\": \"4\",\n            \"publisher\": \"Alnari\",\n            \"publish_year\": \"1988\",\n            \"page_count\": \"256\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=oZhagX6UWOMC&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"2\",\n            \"google_books_id\": null,\n            \"location_id\": \"4\",\n            \"qr_code\": \"BOOK-00008\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"9\",\n            \"title\": \"Ilijada\",\n            \"author\": \"Homer\",\n            \"isbn\": \"9788610003512\",\n            \"description\": \"Ep o poslednjih pedeset dana Trojanskog rata, jedan od najstarijih sačuvanih književnih dela zapadne civilizacije.\",\n            \"category_id\": \"7\",\n            \"publisher\": \"Dereta\",\n            \"publish_year\": \"-800\",\n            \"page_count\": \"512\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=LwVaPwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"2\",\n            \"google_books_id\": null,\n            \"location_id\": \"8\",\n            \"qr_code\": \"BOOK-00009\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"10\",\n            \"title\": \"Proces\",\n            \"author\": \"Franc Kafka\",\n            \"isbn\": \"9788610005731\",\n            \"description\": \"Roman o čoveku koji je optužen i procesuiran od strane nedostupnog autoriteta, bez saznanja o prirodi svog zločina.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"LOM\",\n            \"publish_year\": \"1925\",\n            \"page_count\": \"272\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=pSIWAAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"2\",\n            \"available_copies\": \"2\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00010\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"11\",\n            \"title\": \"Hari Poter i Kamen mudrosti\",\n            \"author\": \"Dž.K. Rouling\",\n            \"isbn\": \"9788610007824\",\n            \"description\": \"Prvi deo čuvene serije o mladom čarobnjaku Hariju Poteru i njegovim avanturama u školi magije Hogvorts.\",\n            \"category_id\": \"8\",\n            \"publisher\": \"Evro Book\",\n            \"publish_year\": \"1997\",\n            \"page_count\": \"336\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=wrOQLV6xB-wC&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"5\",\n            \"available_copies\": \"5\",\n            \"google_books_id\": null,\n            \"location_id\": \"7\",\n            \"qr_code\": \"BOOK-00011\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"12\",\n            \"title\": \"Derviš i smrt\",\n            \"author\": \"Meša Selimović\",\n            \"isbn\": \"9788650517659\",\n            \"description\": \"Jedno od najznačajnijih dela južnoslovenske književnosti. Priča o dervišu Ahmed Nurudinu i njegovoj borbi za pravdu.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1966\",\n            \"page_count\": \"432\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=wM_iswEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00012\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"13\",\n            \"title\": \"Na Drini ćuprija\",\n            \"author\": \"Ivo Andrić\",\n            \"isbn\": \"9788610016154\",\n            \"description\": \"Roman-hronika o mostu na Drini u Višegradu kroz četiri veka. Nobelova nagrada za književnost 1961.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1945\",\n            \"page_count\": \"368\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=PMUSAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"6\",\n            \"available_copies\": \"5\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00013\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"14\",\n            \"title\": \"Mobi Dik\",\n            \"author\": \"Herman Melvil\",\n            \"isbn\": \"9788610003048\",\n            \"description\": \"Avanturistički roman o kapetanu Ahabu i njegovoj opsesivnoj poteri za belim kitom.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Vulkan izdavaštvo\",\n            \"publish_year\": \"1851\",\n            \"page_count\": \"640\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=QPVhDQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"2\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00014\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"15\",\n            \"title\": \"Uvod u programiranje sa Python-om\",\n            \"author\": \"John Zelle\",\n            \"isbn\": \"9781590282410\",\n            \"description\": \"Odličan uvod u programiranje koristeći Python programski jezik.\",\n            \"category_id\": \"10\",\n            \"publisher\": \"Franklin Beedle\",\n            \"publish_year\": \"2010\",\n            \"page_count\": \"552\",\n            \"language\": \"Engleski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=dAIhAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"3\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"9\",\n            \"qr_code\": \"BOOK-00015\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"16\",\n            \"title\": \"Čovek u potrazi za smislom\",\n            \"author\": \"Viktor Frankl\",\n            \"isbn\": \"9788610013283\",\n            \"description\": \"Autobiografsko delo o preživljavanju holokausta i logoterapiji - pronalaženju smisla i u najgorim okolnostima.\",\n            \"category_id\": \"9\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1946\",\n            \"page_count\": \"176\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=K2AvVMCFhHkC&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"5\",\n            \"qr_code\": \"BOOK-00016\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-21 17:22:17\"\n        },\n        {\n            \"id\": \"17\",\n            \"title\": \"Gospođica\",\n            \"author\": \"Ivo Andrić\",\n            \"isbn\": \"9788610011883\",\n            \"description\": \"Roman o škrtoj i usamljenoj ženi Rajki Radaković, prikazan kroz duboku psihološku analizu.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1945\",\n            \"page_count\": \"256\",\n            \"language\": \"Srpski\",\n            \"cover_image\": null,\n            \"total_copies\": \"3\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00017\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"18\",\n            \"title\": \"Seobe\",\n            \"author\": \"Miloš Crnjanski\",\n            \"isbn\": \"9788610005113\",\n            \"description\": \"Ep o seobama srpskog naroda u 18. veku, jedno od najvažnijih dela srpske književnosti.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1929\",\n            \"page_count\": \"400\",\n            \"language\": \"Srpski\",\n            \"cover_image\": null,\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00018\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"19\",\n            \"title\": \"Prokleta avlija\",\n            \"author\": \"Ivo Andrić\",\n            \"isbn\": \"9788610011890\",\n            \"description\": \"Priča u priči o zatvoru u Carigradu gde se susreću različite sudbine i kulture.\",\n            \"category_id\": \"1\",\n            \"publisher\": \"Laguna\",\n            \"publish_year\": \"1954\",\n            \"page_count\": \"128\",\n            \"language\": \"Srpski\",\n            \"cover_image\": null,\n            \"total_copies\": \"3\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"2\",\n            \"qr_code\": \"BOOK-00019\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"20\",\n            \"title\": \"Alisa u Zemlji čuda\",\n            \"author\": \"Luis Kerol\",\n            \"isbn\": \"9788610002102\",\n            \"description\": \"Fantastična priča o devojčici Alisi koja upada u čudesan svet pun neobičnih bića i apsurdnih situacija.\",\n            \"category_id\": \"8\",\n            \"publisher\": \"Vulkan izdavaštvo\",\n            \"publish_year\": \"1865\",\n            \"page_count\": \"176\",\n            \"language\": \"Srpski\",\n            \"cover_image\": \"https://books.google.com/books/content?id=Y7sOAAAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n            \"total_copies\": \"4\",\n            \"available_copies\": \"3\",\n            \"google_books_id\": null,\n            \"location_id\": \"7\",\n            \"qr_code\": \"BOOK-00020\",\n            \"created_at\": \"2026-02-20 17:30:24\",\n            \"updated_at\": \"2026-02-20 17:30:24\"\n        },\n        {\n            \"id\": \"21\",\n            \"title\": \"API Book\",\n            \"author\": \"Postman Test\",\n            \"isbn\": null,\n            \"description\": null,\n            \"category_id\": null,\n            \"publisher\": null,\n            \"publish_year\": null,\n            \"page_count\": null,\n            \"language\": \"Srpski\",\n            \"cover_image\": null,\n            \"total_copies\": \"1\",\n            \"available_copies\": \"1\",\n            \"google_books_id\": null,\n            \"location_id\": null,\n            \"qr_code\": null,\n            \"created_at\": \"2026-02-22 13:22:59\",\n            \"updated_at\": \"2026-02-22 13:22:59\"\n        },\n        {\n            \"id\": \"22\",\n            \"title\": \"Harry Potter\",\n            \"author\": \"J.K. Rowling\",\n            \"isbn\": null,\n            \"description\": null,\n            \"category_id\": null,\n            \"publisher\": null,\n            \"publish_year\": null,\n            \"page_count\": null,\n            \"language\": \"Srpski\",\n            \"cover_image\": null,\n            \"total_copies\": \"1\",\n            \"available_copies\": \"1\",\n            \"google_books_id\": null,\n            \"location_id\": null,\n            \"qr_code\": null,\n            \"created_at\": \"2026-02-23 15:36:17\",\n            \"updated_at\": \"2026-02-23 15:36:17\"\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Book by id",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Book by id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost/library-system/api/books.php?id=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "library-system",
+                "api",
+                "books.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Mon, 23 Feb 2026 20:48:20 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.0.30"
+            },
+            {
+              "key": "Content-Length",
+              "value": "692"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": 200,\n    \"message\": \"Book found\",\n    \"data\": {\n        \"id\": \"1\",\n        \"title\": \"Novi naslov\",\n        \"author\": \"Novi autor\",\n        \"isbn\": \"9788610006513\",\n        \"description\": \"Jedan od najpoznatijih romana svetske književnosti. Priča o ljubavi, strasti i tragediji u ruskom visokom društvu 19. veka.\",\n        \"category_id\": \"1\",\n        \"publisher\": \"Vulkan izdavaštvo\",\n        \"publish_year\": \"1877\",\n        \"page_count\": \"864\",\n        \"language\": \"Srpski\",\n        \"cover_image\": \"https://books.google.com/books/content?id=1LNzDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api\",\n        \"total_copies\": \"5\",\n        \"available_copies\": \"4\",\n        \"google_books_id\": null,\n        \"location_id\": \"1\",\n        \"qr_code\": \"BOOK-00001\",\n        \"created_at\": \"2026-02-20 17:30:24\",\n        \"updated_at\": \"2026-02-23 21:40:22\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create Book",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Create Book",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Postman Test\",\r\n  \"author\": \"API Tester\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/library-system/api/books.php",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "library-system",
+                "api",
+                "books.php"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Mon, 23 Feb 2026 20:49:01 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.0.30"
+            },
+            {
+              "key": "Content-Length",
+              "value": "39"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": 201,\n    \"message\": \"Book created\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Update Book",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 1,\r\n  \"title\": \"Updated via Postman\",\r\n  \"author\": \"Updated Author\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/library-system/api/books.php",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "library-system",
+                "api",
+                "books.php"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Mon, 23 Feb 2026 20:49:59 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.0.30"
+            },
+            {
+              "key": "Content-Length",
+              "value": "319"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": 200,\n    \"message\": \"Book updated\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete Book",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Delete Book",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/library-system/api/books.php",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "library-system",
+                "api",
+                "books.php"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Mon, 23 Feb 2026 20:50:54 GMT"
+            },
+            {
+              "key": "Server",
+              "value": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.0.30"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "PHP/8.0.30"
+            },
+            {
+              "key": "Content-Length",
+              "value": "39"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5, max=100"
+            },
+            {
+              "key": "Connection",
+              "value": "Keep-Alive"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": 200,\n    \"message\": \"Book deleted\"\n}"
+        }
+      ]
+    }
+  ]
+}
